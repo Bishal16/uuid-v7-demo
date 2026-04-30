@@ -1,0 +1,8 @@
+com/demo/uuiddemo/config/DgsConfig.class
+com/demo/uuiddemo/entity/Event.class
+com/demo/uuiddemo/DTO/CreateEventInput.class
+com/demo/uuiddemo/UuidDemoApplication.class
+com/demo/uuiddemo/service/EventService.class
+com/demo/uuiddemo/repository/EventRepository.class
+com/demo/uuiddemo/resolver/EventResolver.class
+com/demo/uuiddemo/config/EventTypeResolver.class

@@ -1,0 +1,27 @@
+scalar DateTime
+
+type Event {
+    id: ID!
+    sequence:Int!
+    title: String!
+    description: String
+    location: String
+    eventDate: DateTime!
+}
+
+input CreateEventInput {
+    title: String!
+    description: String
+    location: String
+    eventDate: String!
+}
+
+type Query {
+    events: [Event!]!
+
+    event(id: ID!): Event
+}
+
+type Mutation {
+    createEvent(input: CreateEventInput!): Event!
+}

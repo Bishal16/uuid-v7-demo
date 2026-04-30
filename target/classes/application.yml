@@ -1,0 +1,35 @@
+spring:
+  application:
+    name: uuid-demo
+  datasource:
+    url: jdbc:postgresql://localhost:5432/test
+    username: mahathir
+    password: 1234
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+  graphql:
+    graphiql:
+      enabled: false    # let DGS handle it
+    path: /graphql
+
+dgs:
+  graphql:
+    graphiql:
+      enabled: true
+      path: /graphiql
+
+server:
+  port: 8081
+
+logging:
+  level:
+    org.springframework.web.servlet.mvc.method.annotation: TRACE
+
+#    /home/mahathir/Downloads/uuid-demo (1)/uuid-demo/src/main/resources/schema/schema.graphqls
